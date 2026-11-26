@@ -1,0 +1,19 @@
+{
+  "name": "Como medir na fiscalização — COSCIP-PE",
+  "short_name": "Medidas",
+  "description": "Aula: como medir distâncias na fiscalização (caminhamento, linha reta e área), com modelos 3D. Funciona sem internet depois de aberta uma vez.",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#c92a2a",
+  "theme_color": "#c92a2a",
+  "lang": "pt-BR",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
